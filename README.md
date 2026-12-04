@@ -1,6 +1,6 @@
 # CondSiteProto
 
-Reproduction code, fixed splits, and experiment configurations (Tables 2–5) for **Condition-Aware Site Prototypes for Joint Multi-Condition Protein Variant Prediction**.
+Reproduction code, fixed splits, and experiment configurations (Tables 2–5) for **Condition-Aware Site Prototypes for Joint Multi-Task Protein Mutant Prediction**.
 
 ## Setup
 
